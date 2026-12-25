@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi all, I'm AmberFox87
 
-<!--
-**AmberFox87/AmberFox87** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mobile developer · native English, learning German
 
-Here are some ideas to get you started:
+> Hello world, I'm a network engineer. Native Italian, learning Finnish. Big on skateboarding. Writing more Haskell.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** `Python & pandas` · `Zig` · `Kotlin` · `SQL` · `C` · `HTML & CSS`
+
+### These days
+
+- 📍 Around Ireland
+- 🧪 Exploring developer tooling
+
+### Interests
+
+- databases
+- open source
+
+### Off-screen
+
+- Enjoys gaming and vinyl records
+- Trying to keep the plants alive
+
+### Quick intro
+
+- 📍 Based in Ireland
+- 💬 Ask me about debugging
+- 🔭 Currently building an open-source library
+
+### Languages
+
+- Learning Hungarian & English
+
+_Have a good one!_
